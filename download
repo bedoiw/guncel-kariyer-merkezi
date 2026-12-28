@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+cookies*.txt
+qa_cookies/
+.env
+.vscode/
+.idea/
+vendor/
